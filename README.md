@@ -2,6 +2,22 @@
 
 ---
 
+## IMF World Economic Outlook 2026: Study Map
+Interactive study map of the IMF *World Economic Outlook, October 2026*, built for my Advanced Macroeconomics course (MSc Economics, University of Gothenburg).
+
+Key features:
+- Metro-style map with five questions, one line each
+- Redrawn charts on inflation, government debt, interest rates and trade
+- Short summaries and key terms for every question
+- Printable PDF handout
+
+Built as a single HTML page with charts drawn in SVG.
+
+**Live map:**  [IMF Outlook Map](https://valerijvasquez.github.io/imf-weo-2026-map/)  
+**Project repository:**  [GitHub - IMF WEO 2026 Map](https://github.com/valerijvasquez/imf-weo-2026-map)
+
+---
+
 ## BB84 Quantum Key Distribution Simulation
 Python implementation of the BB84 protocol, developed as part of my bachelor thesis in Physics.
 
